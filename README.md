@@ -62,3 +62,4 @@ Set the low cut to around 80 Hz on day one and leave it there until you understa
 Arturia and EQ Sitral 295 are trademarks of their respective owners. This page is an independent write-up based on hands-on use and is not affiliated with or endorsed by the vendor.
 
 <!-- m:52f3502ef1 -->
+
